@@ -1,12 +1,24 @@
-# Labs CCNA Level 
-Firtsly, the labs are sort by number **0x.** (where "x" is the lab number) so that you view the`.pkt` extension you need packet tracer to open the labs. My recommendation is refresh the labs executing the following commands (To erase the configuration and practise if you want).
-So, if you want to **reset** the labs
-- On privilege mode 
-```
-write erase
-```
-- Then reload the device
-```
-reload
-```
-If you have any struggle you can enter the guide's file inside the lab's folder 
+# CCNA-Level Hands-On Labs
+
+Packet Tracer labs covering CCNA topics. Each lab includes the topology,
+my final configs, verification output and short troubleshooting notes.
+Based on a Udemy course, with my own configurations and notes.
+
+## Requirements
+- Cisco Packet Tracer (version X.X) to open `.pkt` files
+
+## Labs
+| # | Lab | Topics |
+|---|-----|--------|
+| 01 | DHCP client | DHCP |
+| 02 | DHCP server | DHCP |
+| 03 | DHCP relay | DHCP, ip helper-address |
+| 04 | Basic DNS resolution | DNS |
+
+## Resetting a device
+`write erase` in privileged mode, then `reload`.
+
+---
+## En español
+Laboratorios de nivel CCNA en Packet Tracer, con mis configuraciones,
+salidas de verificación y notas. Basados en un curso de Udemy.
