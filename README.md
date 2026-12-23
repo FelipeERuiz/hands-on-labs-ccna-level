@@ -10,7 +10,7 @@ Based on a Udemy course, with my own configurations and notes.
 ## Labs
 | # | Lab | Topics |
 |---|-----|--------|
-| 01 | DHCP client | DHCP |
+| 01 | [DHCP client](https://github.com/FelipeERuiz/hands-on-labs-ccna-level/blob/main/01.dhcp-client/DHCP%20Client%20-%20Guia.md) | DHCP |
 | 02 | DHCP server | DHCP |
 | 03 | DHCP relay | DHCP, ip helper-address |
 | 04 | Basic DNS resolution | DNS |
